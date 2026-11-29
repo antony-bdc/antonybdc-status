@@ -117,10 +117,10 @@
      "up": 3
     },
     "2026-11-29": {
-     "checks": 1,
-     "latency_n": 1,
-     "latency_sum": 131,
-     "up": 1
+     "checks": 2,
+     "latency_n": 2,
+     "latency_sum": 259,
+     "up": 2
     }
    },
    "incidents": [
@@ -132,10 +132,10 @@
    ],
    "last": {
     "cert_expires": "2026-12-29T23:44:45+00:00",
-    "latency_ms": 131,
+    "latency_ms": 128,
     "reason": "OK",
     "status": 200,
-    "time": "2026-11-29T01:02:24+00:00",
+    "time": "2026-11-29T08:40:54+00:00",
     "up": true
    },
    "name": "duftfinder",
@@ -264,10 +264,10 @@
      "up": 3
     },
     "2026-11-29": {
-     "checks": 1,
-     "latency_n": 1,
-     "latency_sum": 189,
-     "up": 1
+     "checks": 2,
+     "latency_n": 2,
+     "latency_sum": 343,
+     "up": 2
     }
    },
    "incidents": [
@@ -279,10 +279,10 @@
    ],
    "last": {
     "cert_expires": "2026-12-29T23:44:45+00:00",
-    "latency_ms": 189,
+    "latency_ms": 154,
     "reason": "OK",
     "status": 200,
-    "time": "2026-11-29T01:02:24+00:00",
+    "time": "2026-11-29T08:40:54+00:00",
     "up": true
    },
    "name": "Spiele",
@@ -411,24 +411,24 @@
      "up": 3
     },
     "2026-11-29": {
-     "checks": 1,
-     "latency_n": 1,
-     "latency_sum": 3096,
-     "up": 1
+     "checks": 2,
+     "latency_n": 2,
+     "latency_sum": 6398,
+     "up": 2
     }
    },
    "incidents": [],
    "last": {
     "cert_expires": "2027-02-11T10:48:16+00:00",
-    "latency_ms": 3096,
+    "latency_ms": 3302,
     "reason": "OK",
     "status": 200,
-    "time": "2026-11-29T01:02:24+00:00",
+    "time": "2026-11-29T08:40:54+00:00",
     "up": true
    },
    "name": "Website",
    "url": "https://antonybdc.ch"
   }
  },
- "updated": "2026-11-29T01:02:24+00:00"
+ "updated": "2026-11-29T08:40:54+00:00"
 }
