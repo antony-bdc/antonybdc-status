@@ -241,6 +241,12 @@
      "latency_n": 6,
      "latency_sum": 770,
      "up": 6
+    },
+    "2026-12-20": {
+     "checks": 1,
+     "latency_n": 1,
+     "latency_sum": 142,
+     "up": 1
     }
    },
    "incidents": [
@@ -252,10 +258,10 @@
    ],
    "last": {
     "cert_expires": "2027-02-26T23:45:44+00:00",
-    "latency_ms": 62,
+    "latency_ms": 142,
     "reason": "OK",
     "status": 200,
-    "time": "2026-12-19T22:27:05+00:00",
+    "time": "2026-12-20T01:19:16+00:00",
     "up": true
    },
    "name": "duftfinder",
@@ -508,6 +514,12 @@
      "latency_n": 6,
      "latency_sum": 846,
      "up": 6
+    },
+    "2026-12-20": {
+     "checks": 1,
+     "latency_n": 1,
+     "latency_sum": 361,
+     "up": 1
     }
    },
    "incidents": [
@@ -519,10 +531,10 @@
    ],
    "last": {
     "cert_expires": "2027-02-26T23:45:44+00:00",
-    "latency_ms": 60,
+    "latency_ms": 361,
     "reason": "OK",
     "status": 200,
-    "time": "2026-12-19T22:27:05+00:00",
+    "time": "2026-12-20T01:19:16+00:00",
     "up": true
    },
    "name": "Spiele",
@@ -775,6 +787,12 @@
      "latency_n": 5,
      "latency_sum": 9563,
      "up": 5
+    },
+    "2026-12-20": {
+     "checks": 1,
+     "latency_n": 0,
+     "latency_sum": 0,
+     "up": 0
     }
    },
    "incidents": [
@@ -799,12 +817,12 @@
     "latency_ms": null,
     "reason": "connection failed: [Errno 101] Network is unreachable",
     "status": null,
-    "time": "2026-12-19T22:27:05+00:00",
+    "time": "2026-12-20T01:19:16+00:00",
     "up": false
    },
    "name": "Website",
    "url": "https://antonybdc.ch"
   }
  },
- "updated": "2026-12-19T22:27:05+00:00"
+ "updated": "2026-12-20T01:19:16+00:00"
 }
