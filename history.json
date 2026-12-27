@@ -283,6 +283,12 @@
      "latency_n": 5,
      "latency_sum": 555,
      "up": 5
+    },
+    "2026-12-27": {
+     "checks": 1,
+     "latency_n": 1,
+     "latency_sum": 148,
+     "up": 1
     }
    },
    "incidents": [
@@ -294,10 +300,10 @@
    ],
    "last": {
     "cert_expires": "2027-02-26T23:45:44+00:00",
-    "latency_ms": 77,
+    "latency_ms": 148,
     "reason": "OK",
     "status": 200,
-    "time": "2026-12-26T22:18:22+00:00",
+    "time": "2026-12-27T01:42:12+00:00",
     "up": true
    },
    "name": "duftfinder",
@@ -592,6 +598,12 @@
      "latency_n": 5,
      "latency_sum": 635,
      "up": 5
+    },
+    "2026-12-27": {
+     "checks": 1,
+     "latency_n": 1,
+     "latency_sum": 137,
+     "up": 1
     }
    },
    "incidents": [
@@ -603,10 +615,10 @@
    ],
    "last": {
     "cert_expires": "2027-02-26T23:45:44+00:00",
-    "latency_ms": 139,
+    "latency_ms": 137,
     "reason": "OK",
     "status": 200,
-    "time": "2026-12-26T22:18:22+00:00",
+    "time": "2026-12-27T01:42:12+00:00",
     "up": true
    },
    "name": "Spiele",
@@ -901,6 +913,12 @@
      "latency_n": 5,
      "latency_sum": 12547,
      "up": 5
+    },
+    "2026-12-27": {
+     "checks": 1,
+     "latency_n": 0,
+     "latency_sum": 0,
+     "up": 0
     }
    },
    "incidents": [
@@ -933,19 +951,24 @@
      "end": "2026-12-23T21:24:25+00:00",
      "reason": "connection failed: [Errno 101] Network is unreachable",
      "start": "2026-12-23T16:19:00+00:00"
+    },
+    {
+     "end": null,
+     "reason": "connection failed: [Errno 101] Network is unreachable",
+     "start": "2026-12-27T01:42:12+00:00"
     }
    ],
    "last": {
-    "cert_expires": "2027-02-11T10:48:16+00:00",
-    "latency_ms": 1825,
-    "reason": "OK",
-    "status": 200,
-    "time": "2026-12-26T22:18:22+00:00",
-    "up": true
+    "cert_expires": null,
+    "latency_ms": null,
+    "reason": "connection failed: [Errno 101] Network is unreachable",
+    "status": null,
+    "time": "2026-12-27T01:42:12+00:00",
+    "up": false
    },
    "name": "Website",
    "url": "https://antonybdc.ch"
   }
  },
- "updated": "2026-12-26T22:18:22+00:00"
+ "updated": "2026-12-27T01:42:12+00:00"
 }
